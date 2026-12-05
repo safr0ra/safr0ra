@@ -1,4 +1,3 @@
-
 # Hi, I'm Arina 
 
 ### Web Technologies Student | Aspiring Full-Stack Developer
@@ -21,6 +20,11 @@ My main interests include:
 
 I enjoy combining logical thinking with creativity to build functional, visually appealing digital products.
 
+## Featured Projects
+
+- [Personal IT Portfolio](https://safr0ra.github.io/)
+- [Digital China](https://arina.vt25.ee/)
+
 ## Technologies & Tools
 
 ### Web Development
@@ -38,6 +42,7 @@ REST API · AJAX · Responsive Web Design
 ### Programming & Databases
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-Basic-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![Oracle](https://img.shields.io/badge/Oracle_APEX-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Basic-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -63,15 +68,28 @@ UX Research · UI Design · Prototyping · Digital Illustration
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Additional Skills
+### Software Testing & Quality Assurance
 
-- Software Testing & Quality Assurance
 - Test Case Design
 - Boundary Value Analysis
+- Equivalence Partitioning
+- Black-box Testing
+- Google Lighthouse
+- W3C Markup Validation
+
+### Additional Skills
+
 - BPMN 2.0
 - Business Process Modeling
 - Microsoft 365
 - Windows & macOS
+
+## Currently Learning
+
+- SQL and relational databases
+- Git and GitHub workflows
+- Backend development
+- Web application security fundamentals
 
 ## Education
 
@@ -99,6 +117,8 @@ I am looking for an IT internship for Summer 2027.
 ## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/arina-safronova-70097b381/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-181717?style=for-the-badge&logo=github&logoColor=white)](https://safr0ra.github.io/)
+[![Email](https://img.shields.io/badge/Email-safronovaa.arinaa@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:safronovaa.arinaa@gmail.com)
 
 ---
 
